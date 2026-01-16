@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+
+  <!-- INTRO SECTION -->
+  <div id="intro">
+    <h1>Welcome to the Quiz</h1>
+    <p>This quiz has 5 multiple-choice questions.<br>
+       Select one answer per question and see your score at the end.</p>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <!-- QUIZ SECTION -->
+  <div id="quiz" class="hidden">
+    <h2 id="question"></h2>
+
+    <form id="answers">
+      <!-- answers inserted by JavaScript -->
+    </form>
+
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <!-- RESULT SECTION -->
+  <div id="result" class="hidden">
+    <h1>Quiz Result</h1>
+    <p id="score"></p>
+    <button onclick="restartQuiz()">Restart Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
